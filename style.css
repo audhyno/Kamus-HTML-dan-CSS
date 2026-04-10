@@ -1,0 +1,139 @@
+/* Mengaktifkan efek scroll mulus */
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f172a; /* Warna latar gelap */
+    color: #f8fafc;
+}
+
+/* Pengaturan Layar Penuh untuk setiap slide */
+.slide-container {
+    min-height: 100vh; /* Tinggi satu layar penuh */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.main-bg { background-color: #0f172a; }
+.detail-bg { background-color: #1e293b; }
+
+/* Kotak Konten Utama */
+.content-box {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #38bdf8; /* Biru Neon */
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+/* Grid Menu (Membagi HTML & CSS jadi 2 kolom) */
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.menu-column {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.menu-column h2 {
+    color: #e2e8f0;
+    margin-bottom: 20px;
+}
+
+/* Desain Tombol Kode */
+.code-btn {
+    display: block;
+    background-color: #334155;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace; /* Font ala coding */
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+/* Efek saat mouse diarahkan ke tombol (Hover) */
+.code-btn:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* Penyorot khusus tombol <img> */
+.highlight-btn {
+    border: 2px solid #38bdf8;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(56, 189, 248, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+}
+
+/* Desain Halaman Penjelasan */
+.explanation {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Desain Tempat Video */
+.video-wrapper {
+    background: #000;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+video {
+    width: 100%;
+    max-height: 400px;
+    border-radius: 5px;
+}
+
+/* Tombol Kembali */
+.back-btn {
+    display: inline-block;
+    background-color: #ef4444; /* Merah kalem */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #dc2626;
+}
